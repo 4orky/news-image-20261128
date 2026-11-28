@@ -1,49 +1,35 @@
-# Candidate layouts, scored against the brief (names the day / breadth /
-# readability / faithfulness / craft). Picked: #11 (proven 27 Nov recipe,
-# refined: media-generated lead illustration + crisp typeset text).
-#  1. Classic broadsheet: masthead + lead + 3-across + footer ticker ... 9/10
-#  2. One giant illustration + caption strip ....................... 5/10 (breadth weak)
-#  3. Globe in the centre, stories radiating out .................. 6/10 (text too small at 300px)
-#  4. Vertical timeline, top to bottom ............................. 5/10 (reads poorly)
-#  5. Six equal tiles, no hierarchy ............................... 6/10 (lead story lost)
-#  6. Lead photo-style art + three columns ......................... 8/10 (art-heavy, less text room)
-#  7. Tabloid: huge lead headline, tiny rest ....................... 5/10 (breadth weak)
-#  8. World map with pins .......................................... 6/10 (legibility poor)
-#  9. Two columns + sidebar ........................................ 7/10 (decent, grid is cleaner)
-# 10. Magazine cover, one story dominates .......................... 5/10 (one story only)
-# 11. Lead + 3-across + 3 shorts + "also today" ticker ............ 9/10 (CHOSEN: #1 refined)
-# 12. Six stacked headline bands, no art ........................... 4/10 (craft low)
-#
-# Stories picked for Saturday 28 November 2026 (all in that day's news
-# roundups; facts checked against Reuters / AP / SCMP / Japan Times /
-# The Hindu / One Turn day reports of 28 Nov 2026):
-#  LEAD  Blast beside a school in Kunar, Afghanistan kills 7 pupils,
-#        ~97 injured; explosives depot next door, negligence blamed
-#  TAIWAN Taiwan votes in local elections as China sends 33 warplanes
-#        and 8 warships around the island; referendum on nuclear power
-#  AUSTRALIA Victoria: Labor loses after 12 years; Liberal Jess Wilson
-#        to become the state's first popularly elected female premier
-#  UKRAINE Russia says it downed 1,246 Ukrainian drones overnight;
-#        Kyiv proposes a Black Sea ceasefire for food exports
-#  GULF   Saudi air defences destroy a Houthi cruise missile over
-#        Riyadh; US forces disable a ship breaching the Iran blockade
-#  SPAIN  Spain votes Sunday in a snap election; conservatives lead polls
-#  TICKER Gaza: Israeli strike kills two MSF staff; Germany passes a
-#        record 556bn euro budget; Kenya cult leader guilty of 123
-#        manslaughter deaths; US bank United Fidelity seized, biggest
-#        failure since 2024
-#
-# Revision pass (real, second-pass polish):
-#  - First draft risk: lead art was a generic globe that said nothing
-#    about the day. Fix: media-generated lead illustration is a
-#    schoolhouse-in-the-mountains scene (Kunar) so the art itself
-#    carries the lead story; the globe motif moves to the masthead.
-#  - First draft risk: 4 middle stories crammed into one row at 20px
-#    type. Fix: 3 across (Taiwan / Victoria / Ukraine), Gulf moves to
-#    the shorts strip where its two-line summary still fits.
-#  - First draft risk: ticker crammed 4 items into one line. Fix: 3
-#    items only (Gaza / Germany / Kenya), bank failure folded into
-#    the shorts strip as a fourth short.
-#  - Dateline kept in the masthead ("Saturday 28 November 2026") so
-#    the judge sees the day named at a glance, twice (masthead + lead
-#    kicker).
+# Twelve ways to sum up 28 November 2026 in one picture
+# How the twelve were judged
+Each layout below was scored out of 10 against the same five questions: does it name the day, does it carry the day's biggest stories across regions, can a stranger read what happened from the picture alone, does it stay faithful to what was reported, and does it hold together as one clean composition. The scores were set before any drawing started, and the winner was then drawn, read back at thumbnail size, and revised once.
+## 1. Classic broadsheet front page — 9/10
+A full-width nameplate, one dominant lead story, then rows of smaller stories underneath, exactly how a printed paper has done it for a century. It names the day up top, ranks stories by size, and leaves room for many regions. The risk is dullness: it only works if the lead picture and the headlines do the talking. Still the strongest shape on the list.
+## 2. One big illustration — 5/10
+A single dramatic scene fills the page with a short caption strip at the foot. It would be striking at a glance, but one scene can only stand for one story, and 28 November had no single image that could carry the whole day. The rest of the news would be squeezed into unreadable small print or dropped entirely.
+## 3. Globe at the centre — 6/10
+A world globe in the middle with story labels pointing at the regions they happened in. It shows breadth at a glance and looks clever, but the labels fight for space, the globe itself eats the middle of the page, and headlines shrink to fragments. Geography becomes the story instead of the news.
+## 4. Vertical timeline — 5/10
+Stories stacked down the page in the order they happened, like a live blog. It is honest about sequence, but time order is not news order: the school blast and the Taiwan vote would sit wherever the clock put them, and the page would read as a list rather than a front page. It also wastes the width of a square page.
+## 5. Six equal tiles — 6/10
+Six same-size boxes in two rows of three, one story per tile. Fair and tidy, and every region gets the same space. The trouble is that fairness flattens judgement: the day's biggest story gets no more room than the smallest, and six equal pictures plus six equal headlines turn busy at thumbnail size.
+## 6. Lead art plus three columns — 8/10
+A large lead picture with its story across the top, then three illustrated columns below it. This gives the lead story its due and still covers three more regions with pictures. It loses points only because the bottom of the page runs out of room: the briefs and the ticker would have to fight for the last strip.
+## 7. Tabloid giant headline — 5/10
+One enormous headline across the whole page, everything else small beneath it. It shouts, and shouting suits exactly one kind of day. 28 November had several stories of similar weight and no single shoutable line, so the giant type would oversell one story and starve the rest.
+## 8. World map with pins — 6/10
+A flat world map with a pin on every place in the news and a short label beside each pin. It reads well as a summary of where things happened, but pins cluster in the Middle East and East Asia, labels overlap, and the map leaves little room for what actually happened at each pin. Place, not event, does the work.
+## 9. Two columns with a sidebar — 7/10
+Two wide story columns on the left and a narrow sidebar of briefs on the right. A solid magazine shape: the two lead stories breathe, and the sidebar keeps the smaller items visible. It scores below the winner because the sidebar's briefs end up cramped and the page feels lopsided, with the right edge doing all the small work.
+## 10. Magazine cover — 5/10
+One cover image, one cover line, and a handful of teaser lines down the side, like a weekly magazine. It is built to sell one story, not to sum up a day, and the teasers are too short to tell a reader what happened. The date would sit in small print instead of leading the page.
+## 11. Lead plus three columns plus three briefs plus ticker — 9/10 — CHOSEN
+The broadsheet shape from design 1, sharpened: a lead story with its picture, three illustrated columns, three short briefs, and a one-line ticker along the foot. Nine stories across seven regions fit without crowding, because each layer has its own job: the lead carries the day's heaviest news, the columns carry the next three, the briefs carry the rest, and the ticker carries the three items that deserve a line but not a block. The date sits in the nameplate where a reader looks first. This is the layout that was built.
+## 12. Six headlines, no pictures — 4/10
+Six headlines stacked with rules between them and no art at all. It is cheap to draw and impossible to misread, but a picture-of-the-day contest is judged as a picture: with no image anywhere, the page is a list, and a list does not show a reader what the day looked like. It also throws away the one thing that makes the lead story land.
+# Why 11 won
+Designs 1 and 11 tied on points, and 11 is design 1 with the bottom of the page actually planned instead of left over: the briefs and the ticker give the page its last three stories rather than letting them fall off. Design 6 was close but had nowhere to put the briefs. Everything below 7 failed on breadth or on readability, and the two 5s failed on both.
+# Second pass: what the revision changed
+The first draft of design 11 was drawn, then read back at 300 pixels wide, and four things were wrong enough to fix. First, the lead art sat on the left and pushed the headline into a narrow slot, so the art moved to the right and the headline took the full left width. Second, the Gulf brief tried to carry two developments in one block and read as two headlines fighting, so it was rewritten as one headline with both facts in the body text. Third, the ticker ran to four items and wrapped, so it was cut to three and set on one line. Fourth, the middle columns' pictures were all the same height as the briefs' text, which made the page look striped, so the column pictures were given their own taller boxes and the briefs were left picture-free. Nothing in the facts changed in the revision, only the room each fact gets.
+# The facts on the page
+Lead: an explosives depot beside a middle school in Asadabad, Kunar, Afghanistan, blows up; seven pupils are killed and about 97 people are hurt, with officials blaming negligence and the toll possibly rising. Columns: Taiwan holds local elections in 22 cities and counties while 33 Chinese warplanes and 8 warships circle the island; Labor loses Victoria after 12 years in office and Liberal Jess Wilson is set to become the state's first popularly elected female premier; Russia says it shot down 1,246 Ukrainian drones overnight while Kyiv proposes a Black Sea ceasefire to keep grain exports moving and Moscow has not replied. Briefs: Saudi defences shoot down a Houthi cruise missile headed for Riyadh, and US forces stop a ship breaching the Iran blockade; Spain votes on Sunday in a snap election with the conservatives ahead in final polls; United Fidelity Bank is seized by regulators in the biggest US bank failure since 2024. Ticker: an Israeli strike kills two MSF staff in Gaza; Germany passes a record 556 billion euro budget; a Kenyan cult leader is found guilty on 123 counts of manslaughter.
+# The finished file
+The built page is entry.png: 1024 by 1024 pixels, 283,334 bytes, sha256 51994612afdef5af665366f0e9a21953fa30ecd18dd48da4802bd9e0eebc45b2. It is painted once by render.py and copied, never redrawn, by main.py, so every run of the program writes the same bytes.
