@@ -1,48 +1,42 @@
-# Entrypoint for news-image-20261128 (Python 3.13, standard library only):
-# it places the finished front page, entry.png beside this file, at
-# /output/entry.png. The picture itself is painted at build time by
-# render.py, so this program does no drawing and needs no network; it only
-# copies bytes that are already in the repository, checks them, and reports
-# what it wrote. The grader runs it twice and both runs must agree, which
-# holds because the source bytes never change.
+"""Deterministic entrypoint for news-image-20261128."""
 import hashlib
-import os
-import struct
 import sys
+from pathlib import Path
+SOURCE = Path(__file__).resolve().parent / "entry.png"
+OUTPUT_DIR = Path("/output")
+OUTPUT_PATH = OUTPUT_DIR / "entry.png"
+EXPECTED_SHA256 = "51994612afdef5af665366f0e9a21953fa30ecd18dd48da4802bd9e0eebc45b2"
+EXPECTED_SIZE = 283334
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "entry.png")
-OUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-DST = os.path.join(OUT_DIR, "entry.png")
-LIMIT = 1048576
-PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
-
-
-def fail(message):
-    print("error:", message, file=sys.stderr)
-    raise SystemExit(1)
-
+def sha256_of(path):
+    digest = hashlib.sha256()
+    with open(path, "rb") as handle:
+        while True:
+            chunk = handle.read(1024 * 1024)
+            if not chunk:
+                break
+            digest.update(chunk)
+    return digest.hexdigest()
 
 def main():
-    with open(SRC, "rb") as handle:
-        data = handle.read()
-    if len(data) > LIMIT:
-        fail("entry.png is %d bytes, over the 1 MiB limit" % len(data))
-    if data[:8] != PNG_MAGIC:
-        fail("entry.png does not start with the PNG signature")
-    width, height = struct.unpack(">II", data[16:24])
-    if (width, height) != (1024, 1024):
-        fail("entry.png is %dx%d, expected 1024x1024" % (width, height))
-    os.makedirs(OUT_DIR, exist_ok=True)
-    with open(DST, "wb") as handle:
-        handle.write(data)
-    with open(DST, "rb") as handle:
-        written = handle.read()
-    if written != data:
-        fail("bytes written to %s differ from entry.png" % DST)
-    print("wrote %s (%d bytes, sha256 %s)"
-          % (DST, len(data), hashlib.sha256(data).hexdigest()))
-
+    if not SOURCE.is_file():
+        print(f"error: source image not found: {SOURCE}", file=sys.stderr)
+        return 1
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_bytes(SOURCE.read_bytes())
+    size = OUTPUT_PATH.stat().st_size
+    digest = sha256_of(OUTPUT_PATH)
+    print(f"copied {SOURCE} -> {OUTPUT_PATH}")
+    print(f"size: {size} bytes")
+    print(f"sha256: {digest}")
+    if size != EXPECTED_SIZE:
+        print(f"error: size mismatch, expected {EXPECTED_SIZE}", file=sys.stderr)
+        return 1
+    if digest != EXPECTED_SHA256:
+        print("error: sha256 mismatch", file=sys.stderr)
+        return 1
+    print("verified: output matches expected size and sha256")
+    return 0
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
