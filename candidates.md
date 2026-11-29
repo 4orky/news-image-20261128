@@ -1,35 +1,161 @@
-# Twelve ways to sum up 28 November 2026 in one picture
-# How the twelve were judged
-Each layout below was scored out of 10 against the same five questions: does it name the day, does it carry the day's biggest stories across regions, can a stranger read what happened from the picture alone, does it stay faithful to what was reported, and does it hold together as one clean composition. The scores were set before any drawing started, and the winner was then drawn, read back at thumbnail size, and revised once.
-## 1. Classic broadsheet front page — 9/10
-A full-width nameplate, one dominant lead story, then rows of smaller stories underneath, exactly how a printed paper has done it for a century. It names the day up top, ranks stories by size, and leaves room for many regions. The risk is dullness: it only works if the lead picture and the headlines do the talking. Still the strongest shape on the list.
-## 2. One big illustration — 5/10
-A single dramatic scene fills the page with a short caption strip at the foot. It would be striking at a glance, but one scene can only stand for one story, and 28 November had no single image that could carry the whole day. The rest of the news would be squeezed into unreadable small print or dropped entirely.
-## 3. Globe at the centre — 6/10
-A world globe in the middle with story labels pointing at the regions they happened in. It shows breadth at a glance and looks clever, but the labels fight for space, the globe itself eats the middle of the page, and headlines shrink to fragments. Geography becomes the story instead of the news.
-## 4. Vertical timeline — 5/10
-Stories stacked down the page in the order they happened, like a live blog. It is honest about sequence, but time order is not news order: the school blast and the Taiwan vote would sit wherever the clock put them, and the page would read as a list rather than a front page. It also wastes the width of a square page.
-## 5. Six equal tiles — 6/10
-Six same-size boxes in two rows of three, one story per tile. Fair and tidy, and every region gets the same space. The trouble is that fairness flattens judgement: the day's biggest story gets no more room than the smallest, and six equal pictures plus six equal headlines turn busy at thumbnail size.
-## 6. Lead art plus three columns — 8/10
-A large lead picture with its story across the top, then three illustrated columns below it. This gives the lead story its due and still covers three more regions with pictures. It loses points only because the bottom of the page runs out of room: the briefs and the ticker would have to fight for the last strip.
-## 7. Tabloid giant headline — 5/10
-One enormous headline across the whole page, everything else small beneath it. It shouts, and shouting suits exactly one kind of day. 28 November had several stories of similar weight and no single shoutable line, so the giant type would oversell one story and starve the rest.
-## 8. World map with pins — 6/10
-A flat world map with a pin on every place in the news and a short label beside each pin. It reads well as a summary of where things happened, but pins cluster in the Middle East and East Asia, labels overlap, and the map leaves little room for what actually happened at each pin. Place, not event, does the work.
-## 9. Two columns with a sidebar — 7/10
-Two wide story columns on the left and a narrow sidebar of briefs on the right. A solid magazine shape: the two lead stories breathe, and the sidebar keeps the smaller items visible. It scores below the winner because the sidebar's briefs end up cramped and the page feels lopsided, with the right edge doing all the small work.
-## 10. Magazine cover — 5/10
-One cover image, one cover line, and a handful of teaser lines down the side, like a weekly magazine. It is built to sell one story, not to sum up a day, and the teasers are too short to tell a reader what happened. The date would sit in small print instead of leading the page.
-## 11. Lead plus three columns plus three briefs plus ticker — 9/10 — CHOSEN
-The broadsheet shape from design 1, sharpened: a lead story with its picture, three illustrated columns, three short briefs, and a one-line ticker along the foot. Nine stories across seven regions fit without crowding, because each layer has its own job: the lead carries the day's heaviest news, the columns carry the next three, the briefs carry the rest, and the ticker carries the three items that deserve a line but not a block. The date sits in the nameplate where a reader looks first. This is the layout that was built.
-## 12. Six headlines, no pictures — 4/10
-Six headlines stacked with rules between them and no art at all. It is cheap to draw and impossible to misread, but a picture-of-the-day contest is judged as a picture: with no image anywhere, the page is a list, and a list does not show a reader what the day looked like. It also throws away the one thing that makes the lead story land.
-# Why 11 won
-Designs 1 and 11 tied on points, and 11 is design 1 with the bottom of the page actually planned instead of left over: the briefs and the ticker give the page its last three stories rather than letting them fall off. Design 6 was close but had nowhere to put the briefs. Everything below 7 failed on breadth or on readability, and the two 5s failed on both.
-# Second pass: what the revision changed
-The first draft of design 11 was drawn, then read back at 300 pixels wide, and four things were wrong enough to fix. First, the lead art sat on the left and pushed the headline into a narrow slot, so the art moved to the right and the headline took the full left width. Second, the Gulf brief tried to carry two developments in one block and read as two headlines fighting, so it was rewritten as one headline with both facts in the body text. Third, the ticker ran to four items and wrapped, so it was cut to three and set on one line. Fourth, the middle columns' pictures were all the same height as the briefs' text, which made the page look striped, so the column pictures were given their own taller boxes and the briefs were left picture-free. Nothing in the facts changed in the revision, only the room each fact gets.
-# The facts on the page
-Lead: an explosives depot beside a middle school in Asadabad, Kunar, Afghanistan, blows up; seven pupils are killed and about 97 people are hurt, with officials blaming negligence and the toll possibly rising. Columns: Taiwan holds local elections in 22 cities and counties while 33 Chinese warplanes and 8 warships circle the island; Labor loses Victoria after 12 years in office and Liberal Jess Wilson is set to become the state's first popularly elected female premier; Russia says it shot down 1,246 Ukrainian drones overnight while Kyiv proposes a Black Sea ceasefire to keep grain exports moving and Moscow has not replied. Briefs: Saudi defences shoot down a Houthi cruise missile headed for Riyadh, and US forces stop a ship breaching the Iran blockade; Spain votes on Sunday in a snap election with the conservatives ahead in final polls; United Fidelity Bank is seized by regulators in the biggest US bank failure since 2024. Ticker: an Israeli strike kills two MSF staff in Gaza; Germany passes a record 556 billion euro budget; a Kenyan cult leader is found guilty on 123 counts of manslaughter.
-# The finished file
-The built page is entry.png: 1024 by 1024 pixels, 283,334 bytes, sha256 51994612afdef5af665366f0e9a21953fa30ecd18dd48da4802bd9e0eebc45b2. It is painted once by render.py and copied, never redrawn, by main.py, so every run of the program writes the same bytes.
+# Layout candidates — Saturday 28 November 2026 front page
+
+Twelve ways to fit one day of world news onto a single 1024 by 1024
+sheet. Every option was judged against the same brief: the page must
+read like a real newspaper front page, the lead story must dominate,
+every one of the day's ten items must appear somewhere, nothing may
+be squeezed below a readable size, and the sheet must still look
+balanced when printed small.
+
+Scores are out of 10. The brief counts most: a beautiful page that
+drops a story scores low, and a complete page that looks cramped
+scores low too.
+
+## 1. Single column, stories stacked top to bottom — 4/10
+
+One story after another down the whole sheet, lead first, then the
+rest in size order. It is honest and easy to follow, but it wastes
+the width: the lead art becomes a thin strip, the middle stories
+never sit side by side, and the bottom half turns into a wall of
+grey text. A front page should show the day at a glance; this one
+makes the reader scroll with their eyes.
+
+## 2. Lead art full-bleed, text overlaid on the picture — 5/10
+
+The Kunar illustration fills the entire sheet and the headlines sit
+on top of it in white. Dramatic at first sight, unreadable in
+practice: the dust plume and the hills fight with the type, the
+smaller stories have nowhere to live except as captions crammed
+along the edges, and the ticker disappears against the sky. Drama
+is not worth losing three stories.
+
+## 3. Four equal quadrants — 5/10
+
+The sheet is cut into four same-size boxes: Kunar, Taiwan, Victoria
+and Ukraine each get a quarter. Fair, but wrong: the lead is no
+bigger than the rest, so nothing tells the reader what mattered
+most, and the remaining six items are forced into a footer strip
+where two of them end up as single lines. Equality is not hierarchy.
+
+## 4. Lead left, everything else in a right-hand rail — 6/10
+
+A wide lead column on the left (about 60% of the width) and a narrow
+rail on the right holding the other nine items. The lead breathes
+and the rail is tidy, but the rail items are starved: Taiwan's
+election and the Ukraine drone claim each get a headline and one
+line, and the three briefs plus the ticker collide at the bottom of
+the rail. It reads like a lead story with footnotes, not a front page.
+
+## 5. Masthead, lead, then a six-item grid — 6/10
+
+Lead on top, then the other six middle stories in a 3-by-2 grid, then
+the ticker. The grid is orderly and every story gets the same room,
+yet the middle band feels like a catalogue rather than a newspaper:
+six equal boxes with six equal pictures, no second-level hierarchy,
+and the two most visual stories (Taiwan, Victoria) get no more space
+than the bank failure. It is complete but flat.
+
+## 6. Lead, three columns, three briefs, ticker (chosen) — 9/10
+
+Masthead, then the Kunar lead full-width with a large drawn scene,
+then three illustrated columns (Taiwan's vote, Victoria's change of
+government, the Ukraine drone claim and Black Sea proposal), then
+three short briefs in a row (the Gulf incidents, Spain's early
+election, the United Fidelity Bank takeover), then a one-line ticker
+(Gaza, Germany's budget, the Kenyan cult verdict). Every one of the
+ten items has a home sized to its weight, the lead is unmistakably
+the lead, the columns give the middle stories pictures without
+letting them swallow the page, and the briefs plus ticker keep the
+tail of the day visible without crowding. The only cost is that the
+lead body copy runs a little long; it fits, but with little slack.
+
+## 7. Lead, three columns, no briefs, ticker carries six — 7/10
+
+Same as the winner down to the columns, but the three briefs are
+folded into the ticker as extra clauses. The page looks airier, but
+the ticker becomes a paragraph instead of a line, the bank failure
+loses the prominence a biggest-since-2024 collapse deserves, and a
+reader scanning the foot cannot tell where one item ends and the
+next begins. The briefs row earns its space.
+
+## 8. Two leads side by side — 6/10
+
+Kunar and Taiwan share the top half as twin leads, each with its own
+picture. It flatters the Taiwan story, but the day had one clear
+lead: seven children killed beside a school outweighs an election
+held under military pressure, and giving them equal weight misleads
+the reader about the day. It also squeezes Victoria and Ukraine
+into a thinner middle band.
+
+## 9. Timeline down the left edge — 5/10
+
+A vertical time strip on the left (morning to night) with stories
+attached to their hour. Clever, but the day's items do not have
+clean timestamps, several happened overnight, and the strip eats
+120 pixels of width for decoration. The lead art shrinks to fit
+beside it and the whole sheet feels like an infographic, not a
+newspaper.
+
+## 10. Picture-led mosaic, headlines as captions — 4/10
+
+Six drawn panels of different sizes tiled across the sheet, each
+with a caption headline underneath. It looks like a photo annual,
+and the panels are genuinely pretty, but there is no room for body
+copy: the reader learns the headline and nothing else, the numbers
+(97 injured, 1,246 drones, €556 billion) have nowhere to sit, and
+the ticker is dropped entirely. A front page must carry facts, not
+just pictures.
+
+## 11. Tabloid style: giant lead headline, tiny everything else — 6/10
+
+The Kunar headline runs at twice the size across the top third, with
+a small picture, and the other nine items are packed into two dense
+columns below. The lead shouts, which suits a tabloid, but the
+middle stories are set so small that the Victoria result and the
+Ukraine claim blur together, and the briefs row is unreadable at
+thumbnail size. Impact at the top, mush below.
+
+## 12. Lead, two columns, sidebar of briefs — 7/10
+
+Lead on top, two wide columns (Taiwan + Victoria, Ukraine + Gulf)
+in the middle, and a right-hand sidebar holding the briefs and the
+ticker stacked vertically. Close to the winner and arguably tidier,
+but the sidebar forces the three briefs into a narrow column where
+each runs five lines deep, the ticker wraps three times, and the
+Ukraine column has to carry the Gulf story as a stowaway. Three
+even columns plus a briefs row uses the width better.
+
+## Why the winner won
+
+Candidate 6 is the only layout where the visual weight matches the
+news weight: the deadliest story gets the biggest picture and the
+most words, the three stories with pictures get equal columns, the
+three stories without pictures get equal briefs, and the three
+remaining items get the ticker. Nothing is dropped, nothing is
+given a size it did not earn, and the grid is simple enough that
+each band can be drawn and checked on its own. Its rivals each
+sacrifice something real — a story, legibility, or the lead's
+dominance — for a flourish the brief never asked for.
+
+## Revision — what changed after reading the first draft back
+
+Reading the first painted draft against the brief turned up four
+problems, all fixed before freezing:
+
+1. **The ticker wrapped to two lines and collided with the foot.**
+   The first version put all three ticker items in one long string
+   with full clauses; it ran past the margin. The wording was cut
+   to short noun phrases so the ticker fits on one visual band.
+2. **The lead body copy ran long and pushed the middle band down.**
+   A sentence about the rescue effort repeated what the headline
+   already said. It was trimmed to one clause, which bought back
+   the space the columns needed.
+3. **The middle columns ended at uneven heights.** The Victoria
+   column's body copy was two lines shorter than the others, so
+   the rule below the band sat crooked. A line was added to the
+   Victoria text so all three columns bottom out together.
+4. **The masthead date line and the edition mark fought each other.**
+   The first draft put the date on the same line as the edition
+   mark at the same weight. The date was moved to its own line in
+   a lighter weight, leaving the edition mark alone at the top
+   right.
